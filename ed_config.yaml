@@ -1,0 +1,29 @@
+# ED Configuration
+# Environment variables override these values.
+
+ollama:
+  base_url: "http://localhost:11434"
+  draft_model: "nemotron-3-super"
+  fast_model: "llama3.2:3b"
+
+supabase:
+  url: "${SUPABASE_URL}"
+  anon_key: "${SUPABASE_ANON_KEY}"
+
+publishing:
+  site_repo: "git@github.com:saneax/news.saneax.in.git"
+  site_branch: "main"
+  content_dir: "src/content"
+  auto_publish_threshold: 0.85
+  notify_threshold: 0.60
+  local_path: "/home/sanjaupa/apps/news.saneax.in/news-portal"
+
+paths:
+  data_dir: "./data"
+  transcripts_dir: "./data/transcripts"
+  db_path: "./data/ed.db"
+
+research:
+  # brave_api_key: "${BRAVE_API_KEY}"  # optional
+  max_research_videos: 5
+  max_web_sources: 10
